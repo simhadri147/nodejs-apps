@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+**/firebase-service-account.json
+
+# Expo / Metro
+.expo/
+dist/
+web-build/
+
+# Build / export scratch
+.expo-export-test/
+.expo-export-test2/
+
+# Logs & debug
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (optional — remove these lines if you want to share editor settings)
+.idea/
